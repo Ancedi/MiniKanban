@@ -1,0 +1,30 @@
+﻿@inherits StateAwareComponent
+<RoleGate Roles="@(new[] {"Author", "Admin"})">
+	<div class="add-card">
+	<input @bind="title" placeholder ="Title" />
+	<textarea @bind="description" placeholder="beskrivning..." />
+
+	<button @onclick="AddCardAsync">Lägg Till</button>
+</div>
+</RoleGate>"
+
+@code{
+	[Parameter] public string ColumnName { get; set; } = string.Empty;
+
+	private string title = string.Empty;
+	private string description = string.Empty;
+
+	private async Task AddCardAsync()
+	{
+		var card = new Minikanban.Models.KanbanCard
+			{
+				Title = title,
+				Description = description
+			};
+
+			await State.AddCardAsync(ColumnName, card);
+
+			title = string.Empty;
+			description = string.Empty;
+	}
+}

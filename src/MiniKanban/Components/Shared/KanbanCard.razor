@@ -1,0 +1,26 @@
+﻿@inherits Minikanban.Components.Shared.StateAwareComponent
+
+<div class="card">
+	<strong>@Card.Title</strong>
+	<p>@Card.Description</p>
+
+	<div class="move-buttons">
+		@foreach(var target in State.Columns.Select(x => x.Name).Where(x => x != ColumnName))
+		{
+			<button @onclick="() => MoveToAsync(target)">Flytta Till @target</button>
+		}
+	</div>
+</div>
+
+@code {
+	[Parameter] public Minikanban.Models.KanbanCard Card { get; set; } = default!;
+	[Parameter] public string ColumnName { get; set; } = default!;
+
+	private Task MoveToAsync(string to)
+		=> State.MoveCardAsync(ColumnName, to, Card.Id);
+
+	protected override Task StateChanged()
+	{
+		return Task.CompletedTask;
+	}
+}

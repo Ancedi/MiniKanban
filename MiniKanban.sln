@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniKanban", "src\MiniKanban\MiniKanban.csproj", "{7C7751FD-2D03-C1C4-CFAC-8784A97496E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C7751FD-2D03-C1C4-CFAC-8784A97496E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C7751FD-2D03-C1C4-CFAC-8784A97496E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C7751FD-2D03-C1C4-CFAC-8784A97496E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C7751FD-2D03-C1C4-CFAC-8784A97496E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BC2FA00-E3B0-4CEF-9C30-329513661280}
+	EndGlobalSection
+EndGlobal
